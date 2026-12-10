@@ -1,5 +1,7 @@
 # forecast-mcp
 
+[![ci](https://github.com/Yafet01/forecast-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Yafet01/forecast-mcp/actions/workflows/ci.yml)
+
 An [MCP](https://modelcontextprotocol.io) server that lets an AI assistant ask a medicine demand forecasting app what to order. Ask Claude "we have 20 packets of amoxicillin and delivery takes three weeks, what should we order?" and it calls the forecast instead of guessing.
 
 It talks to the [medicine demand forecasting app](https://medicine-demand-forecast.onrender.com) ([code](https://github.com/Yafet01/drug-prescription-app), [case study](https://yafet01.github.io/portfolio/forecasting.html)). It only reads that app's public, aggregated figures. No patient records and no sign-in.
